@@ -1,0 +1,144 @@
+.App {
+  text-align: center;
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+  background-color: #f8f9fa; /* خلفية فاتحة ناعمة */
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.container {
+  max-width: 700px;
+  width: 100%;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08); /* ظل خفيف */
+  padding: 40px;
+}
+
+.header {
+  margin-bottom: 30px;
+}
+
+.subtitle {
+  color: #007bff;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+}
+
+h1 {
+  font-size: 2.2rem;
+  color: #333;
+  margin: 10px 0;
+}
+
+.description {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.form-group.full-width {
+  grid-column: span 2;
+}
+
+label {
+  font-weight: 500;
+  color: #444;
+  margin-bottom: 6px;
+  font-size: 0.85rem;
+}
+
+input, select {
+  padding: 12px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  background-color: #fafafa;
+  font-size: 1rem;
+  color: #333;
+  outline: none;
+  transition: border-color 0.3s, background-color 0.3s;
+}
+
+input:hover, select:hover {
+  background-color: #fff;
+}
+
+input:focus, select:focus {
+  border-color: #007bff;
+  background-color: #fff;
+}
+
+button {
+  background: linear-gradient(90deg, #007bff, #6610f2);
+  color: white;
+  border: none;
+  padding: 15px;
+  font-size: 1.1rem;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: opacity 0.2s, transform 0.2s;
+}
+
+button:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+}
+
+button:disabled {
+  background-color: #ccc;
+  transform: none;
+  opacity: 1;
+}
+
+.result-box {
+  margin-top: 25px;
+  padding: 20px;
+  background-color: #e8f4ff;
+  border-radius: 10px;
+  border: 1px solid #cce5ff;
+}
+
+.result-box p {
+  color: #007bff;
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+.result-box h2 {
+  color: #0056b3;
+  font-size: 2rem;
+  margin: 5px 0;
+}
+
+.error-box {
+  margin-top: 25px;
+  padding: 20px;
+  background-color: #fdecea;
+  border-radius: 10px;
+  border: 1px solid #f5c6cb;
+  color: #c0392b;
+}
+
